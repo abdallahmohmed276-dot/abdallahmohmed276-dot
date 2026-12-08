@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.jpg" alt="Abdallah Mohmed – Mechatronics Engineering & AI Developer" width="100%">
+  <img src="header.jpg" alt="Abdallah Mohmed – Mechatronics Technology & Engineering Student" width="100%">
 </p>
 
 <h2>🧑‍💻 About Me</h2>
@@ -8,7 +8,7 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/abdallah-mohhmed-957a41278" target="_blank" rel="noreferrer nofollow">
+  <a href="https://www.linkedin.com/in/abdallah-mohmed-957a41278" target="_blank" rel="noreferrer nofollow">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-16325C?style=for-the-badge&logo=linkedin&logoColor=93C5FD" alt="Abdallah Mohmed LinkedIn Profile" height="32">
   </a>
   <a href="mailto:abdallahmohmed276@gmail.com">
@@ -35,9 +35,9 @@
   <img src="https://img.shields.io/badge/Proteus%20%26%20SimulIDE-16325C?style=for-the-badge" alt="Circuit Simulation">
 </p>
 
-<h2>🤖 AI &amp; Computer Vision Learning Projects</h2>
-<p>Building practical foundations in supervised learning (regression &amp; classification) using Python and Jupyter, alongside a real-time image classification model trained to recognize vehicles (cars, buses) and everyday objects.</p>
-<img src="ai-ml-banner.jpg" alt="Abdallah Mohmed – AI & Computer Vision Learning Projects" width="100%">
+<h2>🤖 AI &amp; Computer Vision Learning</h2>
+<p>Studying supervised learning (regression &amp; classification) with Python and Jupyter, along with computer vision fundamentals. Public project repositories will appear here as each one is ready to share.</p>
+<img src="ai-ml-banner.jpg" alt="Abdallah Mohmed – AI & Computer Vision Learning" width="100%">
 
 <h2>🏭 Mechatronics &amp; Industrial Control</h2>
 <p>Hands-on PLC programming (Delta SX2 via ISPSoft &amp; DOPSoft), DC motor control prototyping (Arduino &amp; L298N), and 198 hours of practical electrical/mechanical maintenance and control diagnostics at Nissan El-Saba Autoservice.</p>
